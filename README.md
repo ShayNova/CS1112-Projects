@@ -19,17 +19,27 @@ Applies Monte Carlo methods to estimate geometric areas and uses iterative numer
 
 Investigates how changes in model parameters affect computational outcomes through capacitor voltage sensitivity analysis and simulations of colliding objects. Introduces modular program development, array operations, physical modeling, and scientific visualization.
 
-### Project 4: Computational Simulation & Data Classification (In Progress)
+### [Project 4: Computational Simulation & Data Classification](Project-4-Simulation-and-Classification/P4_README.md)
 
 **Focus:** Automata, Data Classification, Exploratory Data Analysis
 
 Explores computational simulation through Conway's Game of Life and introduces data science through the development of an Iris flower classifier. Applies NumPy arrays, Pandas DataFrames, and algorithmic problem decomposition to model evolving systems, analyze multidimensional datasets, and classify observations based on numerical features.
 
+### [Project 5: Event Scheduling](Project-5-Event-Scheduling/P5_README.md)
+**Focus:** Object-Oriented Programming, Scheduling Heuristics, Conflict Resolution
+
+Develops a priority-based event scheduler using classes, time intervals, and event constraints. Loads event data from text files, schedules feasible events, detects conflicts, and visualizes scheduled events.
+
+### [Project 6: Advanced Event Scheduling](Project-6-Advanced-Event-Scheduling/P6_README.md)
+**Focus:** Inheritance, Polymorphism, Recurring Events, Deadline Constraints
+
+Extends the event scheduler with named events, deadline-constrained events, and recurring events. Uses subclass-specific scheduling and visualization behaviors to manage more complex time constraints.
+
 ## Technical Skills & Concepts
 
 **Programming:** Python, Jupyter Notebook
 
-**Libraries:** NumPy, Matplotlib, math, random
+**Libraries:** NumPy, Pandas, Matplotlib, math, random
 
 **Computational Methods:**
 - Numerical approximation and iterative algorithms
@@ -43,6 +53,8 @@ Explores computational simulation through Conway's Game of Life and introduces d
 - Lists and NumPy arrays
 - Program testing and debugging
 - Reading text and CSV files
+- Object-oriented programming, inheritance, and polymorphism
+- Scheduling heuristics and conflict detection
 
 ## Academic Background
 
