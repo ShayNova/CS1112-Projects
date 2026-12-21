@@ -4,17 +4,17 @@ These projects explore the application of computational methods to mathematical 
 
 ## Project Portfolio
 
-### Project 1: Python Fundamentals
+### [Project 1: Python Fundamentals](Project-1-Python-Fundamentals/P1_README.md)
 **Focus:** Numerical Approximation, Conditional Logic, Scientific Visualization
 
 Explores foundational Python programming through numerical approximation, conditional pricing calculations, and geometric modeling. Applications include cube root approximation, automated book-order billing, and interactive shadow visualization.
 
-### Project 2: Monte Carlo Methods 
+### [Project 2: Monte Carlo Methods](Project-2-Monte-Carlo-and-Simulation/P2_README.md)
 **Focus:** Random Sampling, Iterative Algorithms, Computational Modeling
 
 Applies Monte Carlo methods to estimate geometric areas and uses iterative numerical simulations to model capacitor voltage and indicator-light behavior. Emphasizes approximation, computational efficiency, and graphical representation of results.
 
-### Project 3: Sensitivity Analysis 
+### [Project 3: Sensitivity Analysis](Project-3-Modeling-and-Sensitivity-Analysis/P3_README.md)
 **Focus:** Parameter Analysis, Modular Programming, Scientific Computing
 
 Investigates how changes in model parameters affect computational outcomes through capacitor voltage sensitivity analysis and simulations of colliding objects. Introduces modular program development, array operations, physical modeling, and scientific visualization.
