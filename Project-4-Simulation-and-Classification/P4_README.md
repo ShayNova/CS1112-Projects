@@ -1,4 +1,4 @@
-# Project 4 | Computational Simulation & Data Classification
+# Project 4 | Simulation & Data Classification
 
 ## Overview
 
